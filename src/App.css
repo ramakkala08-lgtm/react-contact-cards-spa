@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f4f5f7;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #222;
+}
+
+.app-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 40px 20px 60px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  color: #666;
+  margin-top: 0;
+  margin-bottom: 28px;
+  font-size: 0.95rem;
+}
+
+/* ---------- Form ---------- */
+
+.contact-form {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 24px;
+  text-align: left;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  margin-bottom: 40px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #4a7dfc;
+}
+
+.form-error {
+  color: #c0392b;
+  font-size: 0.85rem;
+  margin: -6px 0 14px;
+}
+
+.add-user-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #4a7dfc;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.add-user-btn:hover {
+  background-color: #3a67e0;
+}
+
+/* ---------- User List / Cards ---------- */
+
+.user-list {
+  text-align: left;
+}
+
+.user-list h2 {
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.empty-message {
+  text-align: center;
+  color: #888;
+  font-style: italic;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.contact-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-left: 4px solid #4a7dfc;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.contact-name {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.contact-card p {
+  margin: 4px 0;
+  font-size: 0.9rem;
+}
+
+.contact-card .label {
+  font-weight: 600;
+  color: #555;
+}
